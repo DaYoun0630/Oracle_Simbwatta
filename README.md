@@ -185,7 +185,7 @@ Oracle_Simbwatta/
 ├── docker/         # Docker 실행 환경
 ├── migrations/     # 데이터베이스 마이그레이션
 ├── scripts/        # 운영 및 배포 스크립트
-└── docs/           # 상세 기술 문서
+└── TECHNICAL_DOCUMENTATION.md  # 상세 기술 문서
 ```
 
 ### Related Source Code
