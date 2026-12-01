@@ -206,7 +206,7 @@ Oracle_Simbwatta/
 실행 환경과 배포 방법에 관한 상세 내용은 아래 문서에서
 확인할 수 있습니다.
 
-[Technical Documentation](docs/TECHNICAL_DOCUMENTATION.md)
+[Technical Documentation](TECHNICAL_DOCUMENTATION.md)
 
 ---
 
